@@ -18,11 +18,11 @@
   --paper:#FBF8F2;
   --cream:#F3ECDF;
   --linen:#E8DECC;
-  --teak:#9A6A3E;
+  --teak:#8A5E36;
   --sepia:#6E5139;
   --ink:#2A211A;
   --body:#4A3E34;
-  --muted:#85776A;
+  --muted:#73675B;
   --night:#15120F;
   --gold:#E7C99F;
   --line:rgba(110,81,57,.18);
@@ -335,7 +335,7 @@ section[id]{scroll-margin-top:72px}
 .dbtn small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .dbtn small i{color:var(--teak);font-style:normal}
 .dbtn b{display:block;margin-top:4px;font:400 22px/1.2 var(--serif);color:var(--ink)}
-.dbtn b.ph{color:#B7A898}
+.dbtn b.ph{color:#7E7163}
 .dbtn:hover{background:var(--paper)}
 .dbtn.act{background:var(--paper);box-shadow:inset 0 -2px 0 var(--teak)}
 .cal{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:30;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 22px 18px;box-shadow:0 30px 60px -28px rgba(42,33,26,.45);opacity:0;transform:translateY(-10px) scale(.97);transform-origin:50% 0;pointer-events:none;transition:opacity .4s var(--ease),transform .5s var(--ease)}
@@ -393,6 +393,8 @@ section[id]{scroll-margin-top:72px}
 .confirm.bad{border-color:#A2402E;box-shadow:0 0 0 3px rgba(162,64,46,.12)}
 .send{width:100%;margin-top:22px;padding:21px}
 .send:disabled{opacity:.6;cursor:wait}
+.consent{margin-top:14px;font-size:13px;line-height:1.55;color:var(--muted)}
+.consent a{color:var(--sepia)}
 .err{display:none;margin-top:14px;font-size:15px;color:#A2402E}
 .ok{display:none;text-align:center;padding:40px 10px}
 .ok .tick{width:72px;height:72px;margin:0 auto 22px;border-radius:50%;border:1px solid var(--teak);display:grid;place-items:center;font-size:28px;color:var(--teak)}
@@ -408,6 +410,10 @@ footer{background:var(--night);color:rgba(251,248,242,.6);border-top:1px solid r
 .ft-g h4{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:400;margin-bottom:16px}
 .ft-g a{display:block;text-decoration:none;color:rgba(251,248,242,.82);font-size:15px;padding:4px 0}
 .ft-g a:hover{color:var(--gold)}
+.ft-legal{display:flex;gap:10px;flex-wrap:wrap}
+.ft-legal a{display:inline-block;padding:8px 16px;border:1px solid rgba(231,201,159,.4);border-radius:999px;color:rgba(251,248,242,.88);text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;transition:background .3s,color .3s}
+.ft-legal a:hover{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.ft-b{align-items:center}
 .ft-b{max-width:1320px;margin:52px auto 0;padding-top:22px;border-top:1px solid rgba(251,248,242,.08);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 @media (max-width:760px){.ft-g{grid-template-columns:1fr 1fr}.ft-g>div:first-child{grid-column:1/-1}}
 
@@ -603,7 +609,7 @@ html.loading .hero-win,html.loading .hero-ring{opacity:0;scale:.94}
     <li class="rv"><b><span class="num" data-to="4">4</span></b><span>Bedrooms</span></li>
     <li class="rv d1"><b><span class="num" data-to="12">12</span></b><span>Guests</span></li>
     <li class="rv d2"><b><span class="num" data-to="2">2</span></b><span>Storeys</span></li>
-    <li class="rv d3"><b><span class="num" data-to="7">7</span><small>km</small></b><span>To Thusharagiri Falls</span></li>
+    <li class="rv d3"><b><span class="num" data-to="10">10</span><small>km</small></b><span>To Thusharagiri Falls</span></li>
   </ul>
 </section>
 
@@ -711,7 +717,7 @@ html.loading .hero-win,html.loading .hero-ring{opacity:0;scale:.94}
         <b>4.92</b>
         <div>
           <div class="stars" aria-label="4.92 out of 5 stars">★★★★★</div>
-          <p>From 12 guest reviews on <a href="https://www.airbnb.co.in/rooms/31676958/reviews" target="_blank" rel="noopener">Airbnb</a><br>92% of guests rated their stay five stars</p>
+          <p>From 12 guest reviews on <a href="https://www.airbnb.co.in/rooms/31676958/reviews" target="_blank" rel="noopener">Airbnb</a> (October 2026)<br>92% of guests rated their stay five stars</p>
         </div>
       </div>
     </div>
@@ -783,10 +789,10 @@ html.loading .hero-win,html.loading .hero-ring{opacity:0;scale:.94}
       <p class="eyebrow rv">Find us</p>
       <h2 class="display h2 rv d1">Engapuzha, <em>Kozhikode</em></h2>
       <p class="lead rv d2" style="margin-bottom:30px">Perfectly placed to explore the natural beauty of God's Own Country.</p>
-      <div class="place rv d2"><b>7<small>km</small></b><div><h4>Thusharagiri Waterfalls</h4><p>Forest trails and waterfalls, a short drive away</p></div></div>
+      <div class="place rv d2"><b>10<small>km</small></b><div><h4>Thusharagiri Waterfalls</h4><p>Forest trails and waterfalls, a short drive away</p></div></div>
       <div class="place rv d3"><b>✦</b><div><h4>Wayanad &amp; Kakkad Vanaparvam</h4><p>Hill country and the Kakkad Vanaparvam Biodiversity Park</p></div></div>
       <div class="place rv d3"><b>✈</b><div><h4>Kozhikode International Airport</h4><p>The nearest airport (CCJ). We can arrange pick-up.</p></div></div>
-      <div class="place rv d4"><b>✉</b><div><h4>Address &amp; contact</h4><p>Engapuzha, Kozhikode District, Kerala, India<br><a href="tel:+919526700051">+91 95267 00051</a> · <a href="mailto:monreveholidays@gmail.com">monreveholidays@gmail.com</a></p></div></div>
+      <div class="place rv d4"><b>✉</b><div><h4>Address &amp; contact</h4><p>Kakkavayal, Engapuzha, Kozhikode District, Kerala, India<br><a href="tel:+919526700051">+91 95267 00051</a> · <a href="mailto:monreveholidays@gmail.com">monreveholidays@gmail.com</a></p></div></div>
     </div>
   </div>
 </section>
@@ -857,6 +863,7 @@ html.loading .hero-win,html.loading .hero-ring{opacity:0;scale:.94}
 
         <label class="confirm" id="confirmBox"><input type="checkbox" id="fCalled" required><span>I've called Mon Rêve on +91 95267 00051 and confirmed my dates are available <i>*</i></span></label>
         <button type="submit" class="btn btn-solid send" id="sBtn">Send enquiry</button>
+        <p class="consent">By sending this enquiry you agree that we may use your details to reply to you and arrange your stay, as described in our <a href="privacy.html">Privacy Policy</a>. Sending an enquiry is not a confirmed booking; see our <a href="terms.html">Terms</a> and <a href="cancellation.html">Cancellation Policy</a>.</p>
         <p class="err" id="errMsg" role="alert"></p>
       </form>
     </div>
@@ -877,10 +884,10 @@ html.loading .hero-win,html.loading .hero-ring{opacity:0;scale:.94}
       <h4>Contact</h4>
       <a href="tel:+919526700051">+91 95267 00051</a>
       <a href="mailto:monreveholidays@gmail.com">monreveholidays@gmail.com</a>
-      <p>Engapuzha, Kozhikode District<br>Kerala, India</p>
+      <p>Kakkavayal, Engapuzha<br>Kozhikode District, Kerala, India</p>
     </div>
   </div>
-  <div class="ft-b"><span>© 2026 Mon Rêve Holiday Home · Kozhikode, Kerala</span><span>Call to check availability before booking</span></div>
+  <div class="ft-b"><span>© 2026 Mon Rêve Holiday Home · Kakkavayal, Engapuzha, Kozhikode, Kerala</span><nav class="ft-legal" aria-label="Policies"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cancellation.html">Cancellation</a><a href="cookies.html">Cookies</a></nav></div>
 </footer>
 
 <!-- ROOM MODAL -->
@@ -1154,7 +1161,12 @@ const ROOMS = [
     const apply = () => { lbImg.src = gal[i].src; lbImg.alt = gal[i].cap; $('lbCap').textContent = gal[i].cap; };
     if (dir) slideSwap([lbImg, $('lbCap')], apply, dir); else apply();
   }
-  document.querySelectorAll('#galG .gi').forEach((f, i) => f.addEventListener('click', () => { gi = i; renderLB(gi); show(lightbox); }));
+  document.querySelectorAll('#galG .gi').forEach((f, i) => {
+    f.tabIndex = 0; f.setAttribute('role', 'button'); f.setAttribute('aria-label', 'View photo: ' + gal[i].cap);
+    const open = () => { gi = i; renderLB(gi); show(lightbox); };
+    f.addEventListener('click', open);
+    f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
 
   function step(d) {
     if (openModal === roomModal) { cur = (cur + d + ROOMS.length) % ROOMS.length; renderRoom(cur, d); }
